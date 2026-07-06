@@ -16,7 +16,7 @@ dataOp=df['Potability']
 X_train,X_test,y_train,y_test=train_test_split(dataInp,dataOp,test_size=0.25,random_state=42)
 model= RandomForestClassifier()
 model.fit(X_train,y_train)
-
+#hi
 
 inputs = [
     gr.inputs.Number(label='ph', default=6.5),
